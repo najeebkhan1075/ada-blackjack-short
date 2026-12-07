@@ -1,0 +1,111 @@
+name: Render Ada Blackjack (2K)
+on:
+  workflow_dispatch:
+
+jobs:
+  render-chunks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "00", start: 0,    end: 96 }
+          - { name: "01", start: 97,   end: 193 }
+          - { name: "02", start: 194,  end: 290 }
+          - { name: "03", start: 291,  end: 386 }
+          - { name: "04", start: 387,  end: 482 }
+          - { name: "05", start: 483,  end: 578 }
+          - { name: "06", start: 579,  end: 674 }
+          - { name: "07", start: 675,  end: 770 }
+          - { name: "08", start: 771,  end: 866 }
+          - { name: "09", start: 867,  end: 962 }
+          - { name: "10", start: 963,  end: 1058 }
+          - { name: "11", start: 1059, end: 1154 }
+          - { name: "12", start: 1155, end: 1250 }
+          - { name: "13", start: 1251, end: 1346 }
+          - { name: "14", start: 1347, end: 1442 }
+          - { name: "15", start: 1443, end: 1538 }
+          - { name: "16", start: 1539, end: 1634 }
+          - { name: "17", start: 1635, end: 1730 }
+          - { name: "18", start: 1731, end: 1826 }
+          - { name: "19", start: 1827, end: 1922 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install deps
+        working-directory: remotion
+        run: npm ci
+      - name: Cache Chrome Headless Shell
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/remotion
+          key: remotion-chrome-${{ runner.os }}
+      - name: Bundle
+        working-directory: remotion
+        run: node scripts/bundle-only.mjs
+      - name: Render frames ${{ matrix.start }}-${{ matrix.end }}
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.333333"
+        run: node scripts/render-frames.mjs
+      - name: Upload chunk frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.name }}
+          path: remotion/out/frames
+          retention-days: 3
+          if-no-files-found: error
+
+  stitch:
+    needs: render-chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download all chunk frames
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: frames-dl
+          merge-multiple: true
+      - name: Verify frame count
+        run: |
+          ls frames-dl | wc -l
+          ls frames-dl | head
+          ls frames-dl | tail
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Stitch + mux audio (2K)
+        run: |
+          mkdir -p out
+          ffmpeg -y -framerate 30 -i frames-dl/%05d.png -i audio/mix.wav \
+            -map 0:v -map 1:a \
+            -c:v libx264 -pix_fmt yuv420p -r 30 -crf 17 -preset medium \
+            -c:a aac -b:a 192k -shortest \
+            -movflags +faststart out/ada-video.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 out/ada-video.mp4
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -of default=nw=1 out/ada-video.mp4
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name,sample_rate -of default=nw=1 out/ada-video.mp4
+      - name: QA stills + loudness
+        run: |
+          mkdir -p out/ada/qa
+          for t in 3 15 30 45 60; do
+            ffmpeg -y -ss $t -i out/ada-video.mp4 -frames:v 1 out/ada/qa/qa-$t.png
+          done
+          ffmpeg -i out/ada-video.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume" || true
+      - name: Upload final video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ada-final
+          path: |
+            out/ada-video.mp4
+            out/ada/qa/*.png
+          retention-days: 14
+          if-no-files-found: error
