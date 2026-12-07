@@ -1,0 +1,61 @@
+{
+ "duration_s": 64.106,
+ "flash": [
+  355,
+  359
+ ],
+ "fps": 30,
+ "note": "1 hook Ada+cat camp golden, 2 Nome party ship wide, 3 sailing bear fear, 4 relief never/rations ship turns, 5 three men ice walk golden, 6 Knight care/alone bear, 7 skills hunt-sew, 8 kitchen-tailor-lighthouse analogy golden, 9 diary will rescue schooner, 10 callback parka home golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 355
+  },
+  {
+   "id": 2,
+   "a": 355,
+   "b": 538
+  },
+  {
+   "id": 3,
+   "a": 538,
+   "b": 761
+  },
+  {
+   "id": 4,
+   "a": 761,
+   "b": 912
+  },
+  {
+   "id": 5,
+   "a": 912,
+   "b": 1117
+  },
+  {
+   "id": 6,
+   "a": 1117,
+   "b": 1390
+  },
+  {
+   "id": 7,
+   "a": 1390,
+   "b": 1497
+  },
+  {
+   "id": 8,
+   "a": 1497,
+   "b": 1579
+  },
+  {
+   "id": 9,
+   "a": 1579,
+   "b": 1742
+  },
+  {
+   "id": 10,
+   "a": 1742,
+   "b": 1923
+  }
+ ]
+}

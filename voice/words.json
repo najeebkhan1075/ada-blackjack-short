@@ -1,0 +1,1147 @@
+[
+ {
+  "word": "For",
+  "start": 0.0,
+  "end": 0.135
+ },
+ {
+  "word": "eight",
+  "start": 0.175,
+  "end": 0.378
+ },
+ {
+  "word": "months,",
+  "start": 0.418,
+  "end": 0.689
+ },
+ {
+  "word": "one",
+  "start": 0.729,
+  "end": 0.864
+ },
+ {
+  "word": "woman",
+  "start": 0.904,
+  "end": 1.107
+ },
+ {
+  "word": "survived",
+  "start": 1.147,
+  "end": 1.451
+ },
+ {
+  "word": "alone",
+  "start": 1.491,
+  "end": 1.694
+ },
+ {
+  "word": "on",
+  "start": 1.734,
+  "end": 1.835
+ },
+ {
+  "word": "an",
+  "start": 1.875,
+  "end": 1.977
+ },
+ {
+  "word": "Arctic",
+  "start": 2.017,
+  "end": 2.253
+ },
+ {
+  "word": "island",
+  "start": 2.293,
+  "end": 2.53
+ },
+ {
+  "word": "with",
+  "start": 2.57,
+  "end": 2.739
+ },
+ {
+  "word": "only",
+  "start": 2.779,
+  "end": 2.948
+ },
+ {
+  "word": "a",
+  "start": 2.988,
+  "end": 3.056
+ },
+ {
+  "word": "cat.",
+  "start": 3.096,
+  "end": 3.265
+ },
+ {
+  "word": "She",
+  "start": 3.265,
+  "end": 3.912
+ },
+ {
+  "word": "had",
+  "start": 3.952,
+  "end": 4.599
+ },
+ {
+  "word": "been",
+  "start": 4.639,
+  "end": 5.448
+ },
+ {
+  "word": "hired",
+  "start": 5.488,
+  "end": 6.459
+ },
+ {
+  "word": "just",
+  "start": 6.499,
+  "end": 7.308
+ },
+ {
+  "word": "to",
+  "start": 7.348,
+  "end": 7.833
+ },
+ {
+  "word": "sew.",
+  "start": 7.873,
+  "end": 8.682
+ },
+ {
+  "word": "Nobody",
+  "start": 8.682,
+  "end": 9.125
+ },
+ {
+  "word": "expected",
+  "start": 9.165,
+  "end": 9.734
+ },
+ {
+  "word": "her",
+  "start": 9.774,
+  "end": 10.026
+ },
+ {
+  "word": "to",
+  "start": 10.066,
+  "end": 10.256
+ },
+ {
+  "word": "become",
+  "start": 10.296,
+  "end": 10.739
+ },
+ {
+  "word": "the",
+  "start": 10.779,
+  "end": 11.031
+ },
+ {
+  "word": "expedition.",
+  "start": 11.071,
+  "end": 11.83
+ },
+ {
+  "word": "In",
+  "start": 11.83,
+  "end": 11.89
+ },
+ {
+  "word": "nineteen",
+  "start": 11.93,
+  "end": 12.11
+ },
+ {
+  "word": "twenty-one,",
+  "start": 12.15,
+  "end": 12.389
+ },
+ {
+  "word": "Ada",
+  "start": 12.429,
+  "end": 12.509
+ },
+ {
+  "word": "Blackjack,",
+  "start": 12.549,
+  "end": 12.769
+ },
+ {
+  "word": "an",
+  "start": 12.809,
+  "end": 12.869
+ },
+ {
+  "word": "Inupiaq",
+  "start": 12.909,
+  "end": 13.068
+ },
+ {
+  "word": "seamstress",
+  "start": 13.108,
+  "end": 13.328
+ },
+ {
+  "word": "in",
+  "start": 13.368,
+  "end": 13.428
+ },
+ {
+  "word": "Nome,",
+  "start": 13.468,
+  "end": 13.588
+ },
+ {
+  "word": "needed",
+  "start": 13.628,
+  "end": 13.767
+ },
+ {
+  "word": "money",
+  "start": 13.807,
+  "end": 13.927
+ },
+ {
+  "word": "to",
+  "start": 13.967,
+  "end": 14.027
+ },
+ {
+  "word": "reclaim",
+  "start": 14.067,
+  "end": 14.227
+ },
+ {
+  "word": "her",
+  "start": 14.267,
+  "end": 14.347
+ },
+ {
+  "word": "sick",
+  "start": 14.387,
+  "end": 14.487
+ },
+ {
+  "word": "son",
+  "start": 14.527,
+  "end": 14.606
+ },
+ {
+  "word": "Bennett",
+  "start": 14.646,
+  "end": 14.806
+ },
+ {
+  "word": "from",
+  "start": 14.846,
+  "end": 14.946
+ },
+ {
+  "word": "an",
+  "start": 14.986,
+  "end": 15.046
+ },
+ {
+  "word": "orphanage.",
+  "start": 15.086,
+  "end": 15.306
+ },
+ {
+  "word": "Explorer",
+  "start": 15.306,
+  "end": 15.451
+ },
+ {
+  "word": "Vilhjalmur",
+  "start": 15.491,
+  "end": 15.668
+ },
+ {
+  "word": "Stefansson",
+  "start": 15.708,
+  "end": 15.886
+ },
+ {
+  "word": "offered",
+  "start": 15.926,
+  "end": 16.055
+ },
+ {
+  "word": "fifty",
+  "start": 16.095,
+  "end": 16.192
+ },
+ {
+  "word": "dollars",
+  "start": 16.232,
+  "end": 16.361
+ },
+ {
+  "word": "a",
+  "start": 16.401,
+  "end": 16.433
+ },
+ {
+  "word": "month",
+  "start": 16.473,
+  "end": 16.57
+ },
+ {
+  "word": "to",
+  "start": 16.61,
+  "end": 16.659
+ },
+ {
+  "word": "join",
+  "start": 16.699,
+  "end": 16.779
+ },
+ {
+  "word": "four",
+  "start": 16.819,
+  "end": 16.9
+ },
+ {
+  "word": "men",
+  "start": 16.94,
+  "end": 17.005
+ },
+ {
+  "word": "claiming",
+  "start": 17.045,
+  "end": 17.19
+ },
+ {
+  "word": "Wrangel",
+  "start": 17.23,
+  "end": 17.359
+ },
+ {
+  "word": "Island,",
+  "start": 17.399,
+  "end": 17.528
+ },
+ {
+  "word": "north",
+  "start": 17.568,
+  "end": 17.665
+ },
+ {
+  "word": "of",
+  "start": 17.705,
+  "end": 17.754
+ },
+ {
+  "word": "Siberia.",
+  "start": 17.794,
+  "end": 17.939
+ },
+ {
+  "word": "Ada",
+  "start": 17.939,
+  "end": 18.125
+ },
+ {
+  "word": "feared",
+  "start": 18.165,
+  "end": 18.491
+ },
+ {
+  "word": "polar",
+  "start": 18.531,
+  "end": 18.811
+ },
+ {
+  "word": "bears,",
+  "start": 18.851,
+  "end": 19.177
+ },
+ {
+  "word": "and",
+  "start": 19.217,
+  "end": 19.404
+ },
+ {
+  "word": "the",
+  "start": 19.444,
+  "end": 19.63
+ },
+ {
+  "word": "other",
+  "start": 19.67,
+  "end": 19.95
+ },
+ {
+  "word": "Native",
+  "start": 19.99,
+  "end": 20.316
+ },
+ {
+  "word": "families",
+  "start": 20.356,
+  "end": 20.775
+ },
+ {
+  "word": "backed",
+  "start": 20.815,
+  "end": 21.141
+ },
+ {
+  "word": "out.",
+  "start": 21.181,
+  "end": 21.414
+ },
+ {
+  "word": "Still,",
+  "start": 21.414,
+  "end": 21.725
+ },
+ {
+  "word": "she",
+  "start": 21.765,
+  "end": 21.942
+ },
+ {
+  "word": "sailed,",
+  "start": 21.982,
+  "end": 22.337
+ },
+ {
+  "word": "with",
+  "start": 22.377,
+  "end": 22.599
+ },
+ {
+  "word": "the",
+  "start": 22.639,
+  "end": 22.816
+ },
+ {
+  "word": "ship's",
+  "start": 22.856,
+  "end": 23.166
+ },
+ {
+  "word": "kitten,",
+  "start": 23.206,
+  "end": 23.561
+ },
+ {
+  "word": "Victoria,",
+  "start": 23.601,
+  "end": 24.045
+ },
+ {
+  "word": "as",
+  "start": 24.085,
+  "end": 24.218
+ },
+ {
+  "word": "their",
+  "start": 24.258,
+  "end": 24.524
+ },
+ {
+  "word": "good-luck",
+  "start": 24.564,
+  "end": 25.007
+ },
+ {
+  "word": "charm.",
+  "start": 25.047,
+  "end": 25.358
+ },
+ {
+  "word": "The",
+  "start": 25.358,
+  "end": 25.738
+ },
+ {
+  "word": "relief",
+  "start": 25.778,
+  "end": 26.443
+ },
+ {
+  "word": "ship",
+  "start": 26.483,
+  "end": 26.958
+ },
+ {
+  "word": "never",
+  "start": 26.998,
+  "end": 27.568
+ },
+ {
+  "word": "came.",
+  "start": 27.608,
+  "end": 28.178
+ },
+ {
+  "word": "After",
+  "start": 28.178,
+  "end": 28.568
+ },
+ {
+  "word": "a",
+  "start": 28.608,
+  "end": 28.737
+ },
+ {
+  "word": "year,",
+  "start": 28.777,
+  "end": 29.167
+ },
+ {
+  "word": "rations",
+  "start": 29.207,
+  "end": 29.726
+ },
+ {
+  "word": "ran",
+  "start": 29.766,
+  "end": 30.026
+ },
+ {
+  "word": "low.",
+  "start": 30.066,
+  "end": 30.39
+ },
+ {
+  "word": "In",
+  "start": 30.39,
+  "end": 30.472
+ },
+ {
+  "word": "January",
+  "start": 30.512,
+  "end": 30.729
+ },
+ {
+  "word": "nineteen",
+  "start": 30.769,
+  "end": 31.013
+ },
+ {
+  "word": "twenty-three,",
+  "start": 31.053,
+  "end": 31.433
+ },
+ {
+  "word": "three",
+  "start": 31.473,
+  "end": 31.635
+ },
+ {
+  "word": "men",
+  "start": 31.675,
+  "end": 31.784
+ },
+ {
+  "word": "walked",
+  "start": 31.824,
+  "end": 32.014
+ },
+ {
+  "word": "across",
+  "start": 32.054,
+  "end": 32.244
+ },
+ {
+  "word": "the",
+  "start": 32.284,
+  "end": 32.392
+ },
+ {
+  "word": "frozen",
+  "start": 32.432,
+  "end": 32.622
+ },
+ {
+  "word": "sea",
+  "start": 32.662,
+  "end": 32.77
+ },
+ {
+  "word": "toward",
+  "start": 32.81,
+  "end": 33.0
+ },
+ {
+  "word": "Siberia",
+  "start": 33.04,
+  "end": 33.257
+ },
+ {
+  "word": "for",
+  "start": 33.297,
+  "end": 33.406
+ },
+ {
+  "word": "help.",
+  "start": 33.446,
+  "end": 33.608
+ },
+ {
+  "word": "They",
+  "start": 33.608,
+  "end": 34.23
+ },
+ {
+  "word": "were",
+  "start": 34.27,
+  "end": 34.891
+ },
+ {
+  "word": "never",
+  "start": 34.931,
+  "end": 35.677
+ },
+ {
+  "word": "seen",
+  "start": 35.717,
+  "end": 36.338
+ },
+ {
+  "word": "again.",
+  "start": 36.378,
+  "end": 37.248
+ },
+ {
+  "word": "Ada",
+  "start": 37.248,
+  "end": 37.403
+ },
+ {
+  "word": "nursed",
+  "start": 37.443,
+  "end": 37.716
+ },
+ {
+  "word": "the",
+  "start": 37.756,
+  "end": 37.911
+ },
+ {
+  "word": "fourth",
+  "start": 37.951,
+  "end": 38.223
+ },
+ {
+  "word": "man,",
+  "start": 38.263,
+  "end": 38.458
+ },
+ {
+  "word": "Lorne",
+  "start": 38.498,
+  "end": 38.731
+ },
+ {
+  "word": "Knight,",
+  "start": 38.771,
+  "end": 39.083
+ },
+ {
+  "word": "until",
+  "start": 39.123,
+  "end": 39.356
+ },
+ {
+  "word": "scurvy",
+  "start": 39.396,
+  "end": 39.668
+ },
+ {
+  "word": "took",
+  "start": 39.708,
+  "end": 39.903
+ },
+ {
+  "word": "him",
+  "start": 39.943,
+  "end": 40.098
+ },
+ {
+  "word": "that",
+  "start": 40.138,
+  "end": 40.333
+ },
+ {
+  "word": "June.",
+  "start": 40.373,
+  "end": 40.606
+ },
+ {
+  "word": "Luckily,",
+  "start": 40.606,
+  "end": 41.441
+ },
+ {
+  "word": "Victoria",
+  "start": 41.481,
+  "end": 42.317
+ },
+ {
+  "word": "stayed.",
+  "start": 42.357,
+  "end": 43.099
+ },
+ {
+  "word": "Unluckily,",
+  "start": 43.099,
+  "end": 43.763
+ },
+ {
+  "word": "Ada",
+  "start": 43.803,
+  "end": 44.045
+ },
+ {
+  "word": "now",
+  "start": 44.085,
+  "end": 44.326
+ },
+ {
+  "word": "had",
+  "start": 44.366,
+  "end": 44.608
+ },
+ {
+  "word": "to",
+  "start": 44.648,
+  "end": 44.829
+ },
+ {
+  "word": "do",
+  "start": 44.869,
+  "end": 45.05
+ },
+ {
+  "word": "every",
+  "start": 45.09,
+  "end": 45.452
+ },
+ {
+  "word": "job",
+  "start": 45.492,
+  "end": 45.734
+ },
+ {
+  "word": "herself.",
+  "start": 45.774,
+  "end": 46.317
+ },
+ {
+  "word": "So",
+  "start": 46.317,
+  "end": 46.414
+ },
+ {
+  "word": "she",
+  "start": 46.454,
+  "end": 46.583
+ },
+ {
+  "word": "taught",
+  "start": 46.623,
+  "end": 46.849
+ },
+ {
+  "word": "herself",
+  "start": 46.889,
+  "end": 47.147
+ },
+ {
+  "word": "to",
+  "start": 47.187,
+  "end": 47.284
+ },
+ {
+  "word": "shoot",
+  "start": 47.324,
+  "end": 47.518
+ },
+ {
+  "word": "foxes,",
+  "start": 47.558,
+  "end": 47.784
+ },
+ {
+  "word": "set",
+  "start": 47.824,
+  "end": 47.953
+ },
+ {
+  "word": "traps,",
+  "start": 47.993,
+  "end": 48.219
+ },
+ {
+  "word": "build",
+  "start": 48.259,
+  "end": 48.452
+ },
+ {
+  "word": "a",
+  "start": 48.492,
+  "end": 48.557
+ },
+ {
+  "word": "boat",
+  "start": 48.597,
+  "end": 48.758
+ },
+ {
+  "word": "and",
+  "start": 48.798,
+  "end": 48.927
+ },
+ {
+  "word": "sew",
+  "start": 48.967,
+  "end": 49.096
+ },
+ {
+  "word": "reindeer-skin",
+  "start": 49.136,
+  "end": 49.588
+ },
+ {
+  "word": "parkas.",
+  "start": 49.628,
+  "end": 49.886
+ },
+ {
+  "word": "It",
+  "start": 49.886,
+  "end": 49.953
+ },
+ {
+  "word": "was",
+  "start": 49.993,
+  "end": 50.082
+ },
+ {
+  "word": "like",
+  "start": 50.122,
+  "end": 50.233
+ },
+ {
+  "word": "running",
+  "start": 50.273,
+  "end": 50.451
+ },
+ {
+  "word": "the",
+  "start": 50.491,
+  "end": 50.58
+ },
+ {
+  "word": "kitchen,",
+  "start": 50.62,
+  "end": 50.819
+ },
+ {
+  "word": "the",
+  "start": 50.859,
+  "end": 50.948
+ },
+ {
+  "word": "tailor",
+  "start": 50.988,
+  "end": 51.144
+ },
+ {
+  "word": "shop",
+  "start": 51.184,
+  "end": 51.295
+ },
+ {
+  "word": "and",
+  "start": 51.335,
+  "end": 51.424
+ },
+ {
+  "word": "the",
+  "start": 51.464,
+  "end": 51.553
+ },
+ {
+  "word": "lighthouse",
+  "start": 51.593,
+  "end": 51.837
+ },
+ {
+  "word": "at",
+  "start": 51.877,
+  "end": 51.944
+ },
+ {
+  "word": "once,",
+  "start": 51.984,
+  "end": 52.117
+ },
+ {
+  "word": "inside",
+  "start": 52.157,
+  "end": 52.312
+ },
+ {
+  "word": "a",
+  "start": 52.352,
+  "end": 52.397
+ },
+ {
+  "word": "freezer.",
+  "start": 52.437,
+  "end": 52.637
+ },
+ {
+  "word": "She",
+  "start": 52.637,
+  "end": 52.755
+ },
+ {
+  "word": "even",
+  "start": 52.795,
+  "end": 52.944
+ },
+ {
+  "word": "wrote",
+  "start": 52.984,
+  "end": 53.162
+ },
+ {
+  "word": "a",
+  "start": 53.202,
+  "end": 53.261
+ },
+ {
+  "word": "will",
+  "start": 53.301,
+  "end": 53.45
+ },
+ {
+  "word": "in",
+  "start": 53.49,
+  "end": 53.579
+ },
+ {
+  "word": "her",
+  "start": 53.619,
+  "end": 53.738
+ },
+ {
+  "word": "diary,",
+  "start": 53.778,
+  "end": 53.986
+ },
+ {
+  "word": "leaving",
+  "start": 54.026,
+  "end": 54.263
+ },
+ {
+  "word": "her",
+  "start": 54.303,
+  "end": 54.422
+ },
+ {
+  "word": "things",
+  "start": 54.462,
+  "end": 54.67
+ },
+ {
+  "word": "to",
+  "start": 54.71,
+  "end": 54.799
+ },
+ {
+  "word": "Bennett.",
+  "start": 54.839,
+  "end": 55.106
+ },
+ {
+  "word": "Then,",
+  "start": 55.106,
+  "end": 55.343
+ },
+ {
+  "word": "in",
+  "start": 55.383,
+  "end": 55.501
+ },
+ {
+  "word": "August",
+  "start": 55.541,
+  "end": 55.817
+ },
+ {
+  "word": "nineteen",
+  "start": 55.857,
+  "end": 56.212
+ },
+ {
+  "word": "twenty-three,",
+  "start": 56.252,
+  "end": 56.803
+ },
+ {
+  "word": "a",
+  "start": 56.843,
+  "end": 56.922
+ },
+ {
+  "word": "rescue",
+  "start": 56.962,
+  "end": 57.238
+ },
+ {
+  "word": "schooner",
+  "start": 57.278,
+  "end": 57.633
+ },
+ {
+  "word": "appeared.",
+  "start": 57.673,
+  "end": 58.067
+ },
+ {
+  "word": "Ada",
+  "start": 58.067,
+  "end": 58.196
+ },
+ {
+  "word": "walked",
+  "start": 58.236,
+  "end": 58.462
+ },
+ {
+  "word": "out",
+  "start": 58.502,
+  "end": 58.632
+ },
+ {
+  "word": "in",
+  "start": 58.672,
+  "end": 58.769
+ },
+ {
+  "word": "a",
+  "start": 58.809,
+  "end": 58.873
+ },
+ {
+  "word": "parka",
+  "start": 58.913,
+  "end": 59.107
+ },
+ {
+  "word": "she",
+  "start": 59.147,
+  "end": 59.276
+ },
+ {
+  "word": "had",
+  "start": 59.316,
+  "end": 59.445
+ },
+ {
+  "word": "stitched",
+  "start": 59.485,
+  "end": 59.776
+ },
+ {
+  "word": "herself,",
+  "start": 59.816,
+  "end": 60.107
+ },
+ {
+  "word": "the",
+  "start": 60.147,
+  "end": 60.276
+ },
+ {
+  "word": "sole",
+  "start": 60.316,
+  "end": 60.478
+ },
+ {
+  "word": "survivor.",
+  "start": 60.518,
+  "end": 60.841
+ },
+ {
+  "word": "The",
+  "start": 60.841,
+  "end": 60.975
+ },
+ {
+  "word": "seamstress",
+  "start": 61.015,
+  "end": 61.383
+ },
+ {
+  "word": "had",
+  "start": 61.423,
+  "end": 61.557
+ },
+ {
+  "word": "outlasted",
+  "start": 61.597,
+  "end": 61.932
+ },
+ {
+  "word": "the",
+  "start": 61.972,
+  "end": 62.105
+ },
+ {
+  "word": "explorers,",
+  "start": 62.145,
+  "end": 62.514
+ },
+ {
+  "word": "and",
+  "start": 62.554,
+  "end": 62.688
+ },
+ {
+  "word": "she",
+  "start": 62.728,
+  "end": 62.861
+ },
+ {
+  "word": "finally",
+  "start": 62.901,
+  "end": 63.169
+ },
+ {
+  "word": "went",
+  "start": 63.209,
+  "end": 63.377
+ },
+ {
+  "word": "home",
+  "start": 63.417,
+  "end": 63.584
+ },
+ {
+  "word": "to",
+  "start": 63.624,
+  "end": 63.724
+ },
+ {
+  "word": "her",
+  "start": 63.764,
+  "end": 63.898
+ },
+ {
+  "word": "son.",
+  "start": 63.938,
+  "end": 64.106
+ }
+]

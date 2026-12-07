@@ -1,0 +1,7 @@
+# Build notes
+- Facts verified 2026-12-06 (NPS, Dartmouth, Wikipedia, Atlas Obscura): Ada Blackjack Inupiaq seamstress, son Bennett TB orphanage, $50/month Stefansson Wrangel Island 1921 with 4 men + kitten Victoria, relief never came, 3 men walked to Siberia Jan 1923 never seen, Knight died scurvy Jun 1923 (narration only, no body), Ada alone ~8 months taught herself shoot/trap foxes, build boat, sew reindeer parkas, diary will to Bennett, rescued 19 Aug 1923 Donaldson sole survivor.
+- Template agent-garbo-short; Arctic snow camp/tent/crates/sled, expedition ship, sea ice/bergs, polar bear, cat Vic, analogy group, rescue schooner. Partial Ada world/cast from earlier duplicate build reused and retimed to this voice.
+- Script 229 words 20 sentences, voice avocado_v2:vdc_3756 speed135, 64.106s, 1923 frames, words scale 0.7895. Mix -14.0 LUFS, true peak -1.2 dBTP, music +3 / SFX -6.
+- Shots: 0-355 hook Ada+cat camp, 355-538 party/ship wide, 538-761 sail/bear fear, 761-912 relief never/rations, 912-1117 three men ice walk, 1117-1390 Knight/alone bear, 1390-1497 skills, 1497-1579 kitchen-tailor-lighthouse analogy golden, 1579-1742 diary/rescue, 1742-1923 callback golden.
+- Fix round: hook/ice-walk golden too dark blue -> day light, hook camera closer, cat scaled 0.75.
+- On finish verify exactly 1923 frames, 1440x2560, 30fps, ending, blackdetect; save out/ada/video.mp4; Release v1.0; numbered delivery + Drive "3D 2k shorts" + title/hashtags. Then Douglas Bader next.

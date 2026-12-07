@@ -1,0 +1,147 @@
+{
+ "full_duration": 64.105667,
+ "sentence_sum_raw": 81.195,
+ "scale": 0.7895272738469118,
+ "sentences": [
+  {
+   "sentence": "For eight months, one woman survived alone on an Arctic island with only a cat.",
+   "start": 0.0,
+   "end": 3.265,
+   "duration": 3.265,
+   "words": 15
+  },
+  {
+   "sentence": "She had been hired just to sew.",
+   "start": 3.265,
+   "end": 8.682,
+   "duration": 5.417,
+   "words": 7
+  },
+  {
+   "sentence": "Nobody expected her to become the expedition.",
+   "start": 8.682,
+   "end": 11.83,
+   "duration": 3.148,
+   "words": 7
+  },
+  {
+   "sentence": "In nineteen twenty-one, Ada Blackjack, an Inupiaq seamstress in Nome, needed money to reclaim her sick son Bennett from an orphanage.",
+   "start": 11.83,
+   "end": 15.306,
+   "duration": 3.475,
+   "words": 21
+  },
+  {
+   "sentence": "Explorer Vilhjalmur Stefansson offered fifty dollars a month to join four men claiming Wrangel Island, north of Siberia.",
+   "start": 15.306,
+   "end": 17.939,
+   "duration": 2.633,
+   "words": 18
+  },
+  {
+   "sentence": "Ada feared polar bears, and the other Native families backed out.",
+   "start": 17.939,
+   "end": 21.414,
+   "duration": 3.475,
+   "words": 11
+  },
+  {
+   "sentence": "Still, she sailed, with the ship's kitten, Victoria, as their good-luck charm.",
+   "start": 21.414,
+   "end": 25.358,
+   "duration": 3.943,
+   "words": 12
+  },
+  {
+   "sentence": "The relief ship never came.",
+   "start": 25.358,
+   "end": 28.178,
+   "duration": 2.82,
+   "words": 5
+  },
+  {
+   "sentence": "After a year, rations ran low.",
+   "start": 28.178,
+   "end": 30.39,
+   "duration": 2.212,
+   "words": 6
+  },
+  {
+   "sentence": "In January nineteen twenty-three, three men walked across the frozen sea toward Siberia for help.",
+   "start": 30.39,
+   "end": 33.608,
+   "duration": 3.218,
+   "words": 15
+  },
+  {
+   "sentence": "They were never seen again.",
+   "start": 33.608,
+   "end": 37.248,
+   "duration": 3.639,
+   "words": 5
+  },
+  {
+   "sentence": "Ada nursed the fourth man, Lorne Knight, until scurvy took him that June.",
+   "start": 37.248,
+   "end": 40.606,
+   "duration": 3.359,
+   "words": 13
+  },
+  {
+   "sentence": "Luckily, Victoria stayed.",
+   "start": 40.606,
+   "end": 43.099,
+   "duration": 2.493,
+   "words": 3
+  },
+  {
+   "sentence": "Unluckily, Ada now had to do every job herself.",
+   "start": 43.099,
+   "end": 46.317,
+   "duration": 3.218,
+   "words": 9
+  },
+  {
+   "sentence": "So she taught herself to shoot foxes, set traps, build a boat and sew reindeer-skin parkas.",
+   "start": 46.317,
+   "end": 49.886,
+   "duration": 3.569,
+   "words": 16
+  },
+  {
+   "sentence": "It was like running the kitchen, the tailor shop and the lighthouse at once, inside a freezer.",
+   "start": 49.886,
+   "end": 52.637,
+   "duration": 2.75,
+   "words": 17
+  },
+  {
+   "sentence": "She even wrote a will in her diary, leaving her things to Bennett.",
+   "start": 52.637,
+   "end": 55.106,
+   "duration": 2.47,
+   "words": 13
+  },
+  {
+   "sentence": "Then, in August nineteen twenty-three, a rescue schooner appeared.",
+   "start": 55.106,
+   "end": 58.067,
+   "duration": 2.961,
+   "words": 9
+  },
+  {
+   "sentence": "Ada walked out in a parka she had stitched herself, the sole survivor.",
+   "start": 58.067,
+   "end": 60.841,
+   "duration": 2.774,
+   "words": 13
+  },
+  {
+   "sentence": "The seamstress had outlasted the explorers, and she finally went home to her son.",
+   "start": 60.841,
+   "end": 64.106,
+   "duration": 3.265,
+   "words": 14
+  }
+ ]
+}
